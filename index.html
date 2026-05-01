@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Control Center | Yahya</title>
+    
+    <!-- FAVICON (Tab Logo) -->
+    <!-- Note: Apni image ka naam 'logo.png' rakh kar usay index.html wali folder mein hi rakhein -->
+    <link rel="icon" type="image/png" href="logo.png">
+    
+    <!-- Premium Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Plus+Jakarta+Sans:wght@300;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-deep: #02060b;
+            --card-bg: rgba(6, 12, 20, 0.98);
+            --cyan: #00d2ff;
+            --text-main: #ffffff;
+            --text-dim: #708090;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background-color: var(--bg-deep);
+            color: var(--text-main);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 50px 20px;
+        }
+
+        .control-panel {
+            background: var(--card-bg);
+            width: 460px;
+            padding: 45px;
+            border-radius: 24px;
+            border: 1px solid rgba(0, 210, 255, 0.3);
+            box-shadow: 0 0 70px rgba(0, 210, 255, 0.15);
+            text-align: center;
+            animation: fadeIn 0.8s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .jarvis-link-container { margin-bottom: 20px; }
+        
+        .jarvis-btn {
+            display: inline-block;
+            background: rgba(0, 210, 255, 0.05);
+            color: var(--cyan);
+            padding: 10px 25px;
+            border: 1px solid var(--cyan);
+            border-radius: 50px;
+            text-decoration: none;
+            font-family: 'Orbitron';
+            font-size: 0.65rem;
+            letter-spacing: 2px;
+            transition: 0.4s;
+        }
+
+        .jarvis-btn:hover {
+            background: var(--cyan);
+            color: #000;
+            box-shadow: 0 0 25px var(--cyan);
+        }
+
+        .bot-glow {
+            width: 80px; height: 80px;
+            background: #000;
+            border: 2px solid var(--cyan);
+            border-radius: 50%;
+            margin: 0 auto 15px;
+            display: flex; justify-content: center; align-items: center;
+            box-shadow: 0 0 20px var(--cyan);
+        }
+
+        .header-title {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.7rem;
+            letter-spacing: 4px;
+            font-weight: 900;
+            color: var(--cyan);
+        }
+
+        .header-sub {
+            font-size: 0.55rem;
+            color: var(--text-dim);
+            letter-spacing: 2px;
+            margin-bottom: 35px;
+            text-transform: uppercase;
+        }
+
+        .input-box { text-align: left; margin-bottom: 18px; }
+        
+        .input-box label {
+            display: block;
+            font-size: 0.6rem;
+            font-weight: 800;
+            color: var(--cyan);
+            margin-bottom: 8px;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 14px 18px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            background-color: rgba(255, 255, 255, 0.05);
+            color: #fff;
+            outline: none;
+            font-size: 0.9rem;
+            transition: 0.3s;
+        }
+
+        input:focus, select:focus {
+            border-color: var(--cyan);
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+
+        input[type="date"]::-webkit-calendar-picker-indicator {
+            filter: invert(1);
+            cursor: pointer;
+        }
+
+        select option { background-color: #0c1520; color: white; }
+
+        .secure-btn {
+            width: 100%;
+            padding: 18px;
+            background-color: var(--cyan);
+            color: #000;
+            border: none;
+            border-radius: 8px;
+            font-family: 'Orbitron';
+            font-weight: 900;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: 0.4s;
+            text-transform: uppercase;
+            margin-top: 15px;
+            letter-spacing: 2px;
+        }
+
+        .secure-btn:hover {
+            background: #fff;
+            box-shadow: 0 0 40px var(--cyan);
+            transform: scale(1.02);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="control-panel">
+        <!-- TOP LINK -->
+        <div class="jarvis-link-container">
+            <a href="https://vapi.ai?demo=true&shareKey=e1599385-2bff-4a69-8f35-4035058493f2&assistantId=45452bd8-b040-4319-a455-9dbbc46195d7" 
+               target="_blank" class="jarvis-btn">TEST JARVIS LIVE</a>
+        </div>
+
+        <!-- MAIN ICON -->
+        <div class="bot-glow">
+            <span style="font-size: 45px;">🤖</span>
+        </div>
+
+        <h2 class="header-title">CONTROL CENTER</h2>
+        <p class="header-sub">AUTOMATION AGENCY | SHORKOT, JHANG</p>
+
+        <form>
+            <!-- USER DATA -->
+            <div class="input-box">
+                <label>Customer Identity</label>
+                <input type="text" placeholder="Your Full Name" required>
+            </div>
+            <div class="input-box">
+                <input type="text" placeholder="WhatsApp Number" required>
+            </div>
+            <div class="input-box">
+                <input type="email" placeholder="Professional Email" required>
+            </div>
+
+            <!-- SERVICE SELECTION -->
+            <div class="input-box">
+                <label>Service Qualification</label>
+                <select required>
+                    <option value="" disabled selected>Choose a Service...</option>
+                    <option>AI Voice Assistant (Jarvis)</option>
+                    <option>Cinematic Video Editing</option>
+                    <option>Photoshop Graphic Design</option>
+                    <option>Shopify Architecture</option>
+                    <option>Automated Workflows</option>
+                </select>
+            </div>
+
+            <!-- DATE & TIME -->
+            <div class="input-box">
+                <label>Select Date</label>
+                <input type="date" required>
+            </div>
+
+            <div class="input-box">
+                <label>Select Time Slot</label>
+                <select required>
+                    <option value="" disabled selected>Available Slots...</option>
+                    <option>Morning (09:00 AM - 12:00 PM)</option>
+                    <option>Afternoon (01:00 PM - 04:00 PM)</option>
+                    <option>Evening (05:00 PM - 08:00 PM)</option>
+                    <option>Night (09:00 PM - 11:00 PM)</option>
+                </select>
+            </div>
+
+            <button type="submit" class="secure-btn">Secure Appointment</button>
+        </form>
+    </div>
+
+</body>
+</html>
